@@ -1,0 +1,10 @@
+{
+	"id": "embed-highlighter",
+	"name": "Embed Highlighter",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Highlight text within embedded notes using various syntax methods: embed titles, inline code, data attributes, and paragraph numbers.",
+	"author": "Prabhupada Archive",
+	"authorUrl": "https://prabhupada.io",
+	"isDesktopOnly": false
+}
